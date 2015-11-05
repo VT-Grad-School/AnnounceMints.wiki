@@ -1,0 +1,1 @@
+# Example weekly posting with contact info sanitized #
